@@ -1,4 +1,7 @@
-"""Publicador do @homemurbano.store (API do Instagram via graph.facebook.com).
+"""Publicador do @homemurbano.store (API do Instagram).
+
+Aceita os dois tipos de token: o do login do Instagram (começa com "IG", usa
+graph.instagram.com) e o do login do Facebook (usa graph.facebook.com).
 
 Uso: python3 agente/publicacao/publicar.py agenda-AAAA-MM-DD.json [--seco]
   --seco  só mostra o que publicaria, não chama a API de publicação.
@@ -25,7 +28,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 BRT = timezone(timedelta(hours=-3))  # Brasília, sem horário de verão
-GRAPH = "https://graph.facebook.com/v24.0"
+VERSAO = "v24.0"
 PUB = Path(__file__).resolve().parent          # agente/publicacao
 RAIZ = PUB.parent                              # agente/
 ARQ_PUBLICADOS = PUB / "publicados.json"
@@ -39,7 +42,12 @@ def log(msg):
 
 
 def token():
-    return os.environ.get("IG_ACCESS_TOKEN") or os.environ.get("IG_ACESS_TOKEN") or ""
+    return (os.environ.get("IG_ACCESS_TOKEN") or os.environ.get("IG_ACESS_TOKEN") or "").strip()
+
+
+def servidor():
+    host = "graph.instagram.com" if token().startswith("IG") else "graph.facebook.com"
+    return f"https://{host}/{VERSAO}"
 
 
 def mascarar(texto):
@@ -127,7 +135,7 @@ def api(metodo, rota, params=None):
     params = dict(params or {})
     params["access_token"] = token()
     dados = urllib.parse.urlencode(params).encode()
-    url = f"{GRAPH}/{rota}"
+    url = f"{servidor()}/{rota}"
     if metodo == "GET":
         req = urllib.request.Request(f"{url}?{dados.decode()}")
     else:

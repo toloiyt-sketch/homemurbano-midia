@@ -23,12 +23,19 @@ jobs:
               sys.exit("ERRO: falta IG_ACCESS_TOKEN ou IG_USER_ID")
           if not ig.isdigit():
               sys.exit("ERRO: IG_USER_ID deve ter só números")
+          if token.startswith("IG"):
+              print("Tipo de token: login do Instagram")
+              url = "https://graph.instagram.com/v24.0/me?fields=user_id,username"
+          else:
+              print("Tipo de token: login do Facebook")
+              url = f"https://graph.facebook.com/v24.0/{ig}?fields=username"
           req = urllib.request.Request(
-              f"https://graph.facebook.com/v24.0/{ig}?fields=username",
+              url,
               headers={"Authorization": "Bearer " + token})
           try:
               with urllib.request.urlopen(req, timeout=30) as r:
-                  nome = json.load(r).get("username", "")
+                  dados = json.load(r)
+              nome = dados.get("username", "")
           except urllib.error.HTTPError as e:
               try:
                   codigo = json.load(e)["error"]["code"]
@@ -40,5 +47,7 @@ jobs:
           print("Conta:", nome)
           if nome != "homemurbano.store":
               sys.exit("ERRO: conta diferente de homemurbano.store")
+          if "user_id" in dados and str(dados["user_id"]) != ig:
+              sys.exit("ERRO: IG_USER_ID não é o desta conta")
           print("OK: token funcionando")
           PY
