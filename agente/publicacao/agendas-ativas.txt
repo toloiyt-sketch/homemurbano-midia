@@ -1,0 +1,2 @@
+# Agendas ativas (uma por linha). Linhas com # são ignoradas.
+# O publicador da nuvem (Claude) cobre até 13/12/2026. Daqui só entram agendas a partir de 14/12.

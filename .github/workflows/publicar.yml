@@ -1,0 +1,46 @@
+name: Publicar Instagram
+on:
+  schedule:
+    # GitHub usa UTC. 8h-21h de Brasília = 11h-00h UTC. A cada 15 min (o GitHub pode atrasar alguns minutos).
+    - cron: "7,22,37,52 11-23 * * *"
+    - cron: "7,22,37,52 0 * * *"
+  workflow_dispatch:
+    inputs:
+      seco:
+        description: "Só simular (não publica)"
+        type: boolean
+        default: true
+concurrency:
+  group: publicar-instagram   # nunca roda duas vezes ao mesmo tempo
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Rodar agendas ativas
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          TZ: America/Sao_Paulo
+        run: |
+          SECO=""
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.seco }}" = "true" ]; then SECO="--seco"; fi
+          while read -r ag || [ -n "$ag" ]; do
+            ag="$(echo "$ag" | tr -d '\r')"
+            [ -z "$ag" ] && continue
+            case "$ag" in \#*) continue;; esac
+            echo "== $ag"
+            python3 agente/publicacao/publicar.py "$ag" $SECO || echo "::warning::$ag terminou com erro"
+          done < agente/publicacao/agendas-ativas.txt
+      - name: Salvar registro de publicados
+        run: |
+          git config user.name "publicador-homem-urbano"
+          git config user.email "actions@users.noreply.github.com"
+          git add agente/publicacao/publicados.json
+          git diff --cached --quiet || (git commit -m "Registro de publicação" && git pull --rebase && git push)
