@@ -1,0 +1,44 @@
+name: Testar token do Instagram
+
+# Só consulta o nome da conta. Não publica nada e não mostra o token.
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  testar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Consultar a conta
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: |
+          python3 - <<'PY'
+          import json, os, sys, urllib.error, urllib.parse, urllib.request
+          token = os.environ.get("IG_ACCESS_TOKEN", "").strip()
+          ig = os.environ.get("IG_USER_ID", "").strip()
+          if not token or not ig:
+              sys.exit("ERRO: falta IG_ACCESS_TOKEN ou IG_USER_ID")
+          if not ig.isdigit():
+              sys.exit("ERRO: IG_USER_ID deve ter só números")
+          req = urllib.request.Request(
+              f"https://graph.facebook.com/v24.0/{ig}?fields=username",
+              headers={"Authorization": "Bearer " + token})
+          try:
+              with urllib.request.urlopen(req, timeout=30) as r:
+                  nome = json.load(r).get("username", "")
+          except urllib.error.HTTPError as e:
+              try:
+                  codigo = json.load(e)["error"]["code"]
+              except Exception:
+                  codigo = "?"
+              sys.exit(f"ERRO: a Meta recusou (HTTP {e.code}, codigo {codigo})")
+          except Exception as e:
+              sys.exit("ERRO: falha na consulta (" + type(e).__name__ + ")")
+          print("Conta:", nome)
+          if nome != "homemurbano.store":
+              sys.exit("ERRO: conta diferente de homemurbano.store")
+          print("OK: token funcionando")
+          PY
