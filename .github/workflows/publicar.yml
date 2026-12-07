@@ -1,5 +1,8 @@
 name: Publicar Instagram
 on:
+  push:
+    paths:
+      - 'agente/publicacao/agendas-ativas.txt'
   schedule:
     # GitHub usa UTC. 8h-21h de Brasília = 11h-00h UTC. A cada 15 min (o GitHub pode atrasar alguns minutos).
     - cron: "7,22,37,52 11-23 * * *"
