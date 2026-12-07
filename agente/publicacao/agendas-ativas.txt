@@ -1,5 +1,5 @@
 # Agendas ativas (uma por linha). Linhas com # são ignoradas.
 # 06/12/2026: o projeto da nuvem foi apagado; o GitHub Actions publica a partir da semana 07 a 13/12.
 agenda-teste-story.json
-agenda-2026-12-07.json
+agenda-2026-12-07-v2.json
 # Ligado em 06/12 22h: mudança neste arquivo dispara o publicador na hora.
