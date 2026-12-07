@@ -1,0 +1,10 @@
+{
+ "semana": "teste 06/12/2026",
+ "base_url": "https://toloiyt-sketch.github.io/homemurbano-midia/",
+ "veto_ate": "2026-12-06T22:00:00-03:00",
+ "regras": "Teste da publicação real com um story de 06/12 (pedido do Gustavo).",
+ "itens": [
+  {"id": "2026-12-06-story-2100", "quando": "2026-12-06T21:00:00-03:00", "tipo": "story",
+   "arquivos": ["2026-12-06/story-2100.jpg"], "revisao": "posts/revisao-stories-2026-12-06.md"}
+ ]
+}
