@@ -1,0 +1,264 @@
+{
+ "semana": "2026-12-07 a 2026-12-13",
+ "base_url": "https://toloiyt-sketch.github.io/homemurbano-midia/",
+ "veto_ate": "2026-12-07T12:00:00-03:00",
+ "regras": "Só publica item com revisão aprovada, arquivos online, sem [FALTA INFORMAÇÃO] e sem veto em vetos.md.",
+ "itens": [
+  {
+   "id": "2026-12-07-story-0830",
+   "quando": "2026-12-07T08:30:00-03:00",
+   "tipo": "story",
+   "arquivos": [
+    "2026-12-07/story-0830-v2.jpg"
+   ],
+   "revisao": "posts/revisao-stories-2026-12-07.md"
+  },
+  {
+   "id": "2026-12-07-story-1230",
+   "quando": "2026-12-07T12:30:00-03:00",
+   "tipo": "story",
+   "arquivos": [
+    "2026-12-07/story-1230-v2.jpg"
+   ],
+   "revisao": "posts/revisao-stories-2026-12-07.md"
+  },
+  {
+   "id": "2026-12-07-feed",
+   "quando": "2026-12-07T19:00:00-03:00",
+   "tipo": "carrossel",
+   "arquivos": [
+    "2026-12-07/feed-01-v2.jpg",
+    "2026-12-07/feed-02-v2.jpg",
+    "2026-12-07/feed-03-v2.jpg",
+    "2026-12-07/feed-04-v2.jpg"
+   ],
+   "legenda": "posts/2026-12-07/legenda.md",
+   "revisao": "posts/2026-12-07/revisao.md"
+  },
+  {
+   "id": "2026-12-07-story-2100",
+   "quando": "2026-12-07T21:00:00-03:00",
+   "tipo": "story",
+   "arquivos": [
+    "2026-12-07/story-2100-v2.jpg"
+   ],
+   "revisao": "posts/revisao-stories-2026-12-07.md"
+  },
+  {
+   "id": "2026-12-08-story-0830",
+   "quando": "2026-12-08T08:30:00-03:00",
+   "tipo": "story",
+   "arquivos": [
+    "2026-12-08/story-0830-v2.jpg"
+   ],
+   "revisao": "posts/revisao-stories-2026-12-08.md"
+  },
+  {
+   "id": "2026-12-08-story-1230",
+   "quando": "2026-12-08T12:30:00-03:00",
+   "tipo": "story",
+   "arquivos": [
+    "2026-12-08/story-1230-v2.jpg"
+   ],
+   "revisao": "posts/revisao-stories-2026-12-08.md"
+  },
+  {
+   "id": "2026-12-08-reels",
+   "quando": "2026-12-08T20:00:00-03:00",
+   "tipo": "reels",
+   "arquivos": [
+    "2026-12-08/reels-v3.mp4"
+   ],
+   "legenda": "posts/2026-12-08/legenda-reels.md",
+   "revisao": "posts/2026-12-08/revisao-reels.md"
+  },
+  {
+   "id": "2026-12-08-story-2100",
+   "quando": "2026-12-08T21:00:00-03:00",
+   "tipo": "story",
+   "arquivos": [
+    "2026-12-08/story-2100-v2.jpg"
+   ],
+   "revisao": "posts/revisao-stories-2026-12-08.md"
+  },
+  {
+   "id": "2026-12-09-story-0830",
+   "quando": "2026-12-09T08:30:00-03:00",
+   "tipo": "story",
+   "arquivos": [
+    "2026-12-09/story-0830-v2.jpg"
+   ],
+   "revisao": "posts/revisao-stories-2026-12-09.md"
+  },
+  {
+   "id": "2026-12-09-feed",
+   "quando": "2026-12-09T12:30:00-03:00",
+   "tipo": "carrossel",
+   "arquivos": [
+    "2026-12-09/feed-01-v3.jpg",
+    "2026-12-09/feed-02-v3.jpg",
+    "2026-12-09/feed-03-v3.jpg",
+    "2026-12-09/feed-04-v3.jpg",
+    "2026-12-09/feed-05-v3.jpg",
+    "2026-12-09/feed-06-v3.jpg",
+    "2026-12-09/feed-07-v3.jpg"
+   ],
+   "legenda": "posts/2026-12-09/legenda.md",
+   "revisao": "posts/2026-12-09/revisao.md"
+  },
+  {
+   "id": "2026-12-09-story-1230",
+   "quando": "2026-12-09T12:30:00-03:00",
+   "tipo": "story",
+   "arquivos": [
+    "2026-12-09/story-1230-v2.jpg"
+   ],
+   "revisao": "posts/revisao-stories-2026-12-09.md"
+  },
+  {
+   "id": "2026-12-09-story-2100",
+   "quando": "2026-12-09T21:00:00-03:00",
+   "tipo": "story",
+   "arquivos": [
+    "2026-12-09/story-2100-v2.jpg"
+   ],
+   "revisao": "posts/revisao-stories-2026-12-09.md"
+  },
+  {
+   "id": "2026-12-10-story-0830",
+   "quando": "2026-12-10T08:30:00-03:00",
+   "tipo": "story",
+   "arquivos": [
+    "2026-12-10/story-0830-v3.jpg"
+   ],
+   "revisao": "posts/revisao-stories-2026-12-10.md"
+  },
+  {
+   "id": "2026-12-10-story-1230",
+   "quando": "2026-12-10T12:30:00-03:00",
+   "tipo": "story",
+   "arquivos": [
+    "2026-12-10/story-1230-v3.jpg"
+   ],
+   "revisao": "posts/revisao-stories-2026-12-10.md"
+  },
+  {
+   "id": "2026-12-10-story-2100",
+   "quando": "2026-12-10T21:00:00-03:00",
+   "tipo": "story",
+   "arquivos": [
+    "2026-12-10/story-2100-v3.jpg"
+   ],
+   "revisao": "posts/revisao-stories-2026-12-10.md"
+  },
+  {
+   "id": "2026-12-11-story-0830",
+   "quando": "2026-12-11T08:30:00-03:00",
+   "tipo": "story",
+   "arquivos": [
+    "2026-12-11/story-0830-v2.jpg"
+   ],
+   "revisao": "posts/revisao-stories-2026-12-11.md"
+  },
+  {
+   "id": "2026-12-11-story-1230",
+   "quando": "2026-12-11T12:30:00-03:00",
+   "tipo": "story",
+   "arquivos": [
+    "2026-12-11/story-1230-v2.jpg"
+   ],
+   "revisao": "posts/revisao-stories-2026-12-11.md"
+  },
+  {
+   "id": "2026-12-11-feed",
+   "quando": "2026-12-11T19:00:00-03:00",
+   "tipo": "carrossel",
+   "arquivos": [
+    "2026-12-11/feed-01-v2.jpg",
+    "2026-12-11/feed-02-v2.jpg",
+    "2026-12-11/feed-03-v2.jpg",
+    "2026-12-11/feed-04-v2.jpg"
+   ],
+   "legenda": "posts/2026-12-11/legenda.md",
+   "revisao": "posts/2026-12-11/revisao.md"
+  },
+  {
+   "id": "2026-12-11-story-2100",
+   "quando": "2026-12-11T21:00:00-03:00",
+   "tipo": "story",
+   "arquivos": [
+    "2026-12-11/story-2100-v2.jpg"
+   ],
+   "revisao": "posts/revisao-stories-2026-12-11.md"
+  },
+  {
+   "id": "2026-12-12-story-1000",
+   "quando": "2026-12-12T10:00:00-03:00",
+   "tipo": "story",
+   "arquivos": [
+    "2026-12-12/story-1000-v3.jpg"
+   ],
+   "revisao": "posts/revisao-stories-2026-12-12.md"
+  },
+  {
+   "id": "2026-12-12-reels",
+   "quando": "2026-12-12T11:00:00-03:00",
+   "tipo": "reels",
+   "arquivos": [
+    "2026-12-12/reels-v2.mp4"
+   ],
+   "legenda": "posts/2026-12-12/legenda-reels.md",
+   "revisao": "posts/2026-12-12/revisao-reels.md"
+  },
+  {
+   "id": "2026-12-12-story-1300",
+   "quando": "2026-12-12T13:00:00-03:00",
+   "tipo": "story",
+   "arquivos": [
+    "2026-12-12/story-1300-v2.jpg"
+   ],
+   "revisao": "posts/revisao-stories-2026-12-12.md"
+  },
+  {
+   "id": "2026-12-12-story-2100",
+   "quando": "2026-12-12T21:00:00-03:00",
+   "tipo": "story",
+   "arquivos": [
+    "2026-12-12/story-2100-v2.jpg"
+   ],
+   "revisao": "posts/revisao-stories-2026-12-12.md"
+  },
+  {
+   "id": "2026-12-13-story-1100",
+   "quando": "2026-12-13T11:00:00-03:00",
+   "tipo": "story",
+   "arquivos": [
+    "2026-12-13/story-1100-v2.jpg"
+   ],
+   "revisao": "posts/revisao-stories-2026-12-13.md"
+  },
+  {
+   "id": "2026-12-13-feed",
+   "quando": "2026-12-13T20:00:00-03:00",
+   "tipo": "carrossel",
+   "arquivos": [
+    "2026-12-13/feed-01-v3.jpg",
+    "2026-12-13/feed-02-v3.jpg",
+    "2026-12-13/feed-03-v3.jpg",
+    "2026-12-13/feed-04-v3.jpg",
+    "2026-12-13/feed-05-v3.jpg"
+   ],
+   "legenda": "posts/2026-12-13/legenda.md",
+   "revisao": "posts/2026-12-13/revisao.md"
+  },
+  {
+   "id": "2026-12-13-story-2100",
+   "quando": "2026-12-13T21:00:00-03:00",
+   "tipo": "story",
+   "arquivos": [
+    "2026-12-13/story-2100-v2.jpg"
+   ],
+   "revisao": "posts/revisao-stories-2026-12-13.md"
+  }
+ ]
+}
