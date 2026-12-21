@@ -11,6 +11,6 @@ Gostou de alguma? Chama no direct com o seu tamanho.
 
 ## Fontes e licenças
 - Marcas e preços conferidos em homemurbanostore.com.br em 21/12/2026.
-- Música: lo-fi composta por código (lofi.js nesta pasta), uso livre.
-- Sem narração.
-- Imagens: fotos de produto da pasta `produtos` e modelos de IA com recorte sem logo.
+- Música: "Tinsel and Mistletoe", Ahjay Stelino, Mixkit Free Music License.
+- Narração: voz Paulo (ElevenLabs).
+- Imagens: fotos de produto da pasta `produtos` e modelos de IA com recorte sem logo e cabides em 3D gerados por IA.
