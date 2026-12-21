@@ -3,3 +3,5 @@
 agenda-teste-story.json
 agenda-2026-12-07-v4.json
 # Ligado em 06/12 22h: mudança neste arquivo dispara o publicador (na hora ou em até 2 min, se já houver um esperando).
+# 21/12/2026: Gustavo aprovou 22 e 23/12.
+agenda-2026-12-22.json
